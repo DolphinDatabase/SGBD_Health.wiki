@@ -1,5 +1,3 @@
-   Glad to see you here!
-
 1. Leandro Massafera Vieira (P.O) [LinkedIn](http://linkedin.com/in/leandro-massafera), [Github](https://github.com/Leandro-massafera) 
 2. Neylkson Diniz Pereira (Scrum Master) [LinkedIn](https://www.linkedin.com/in/neylkson-diniz-a3b9396b), [GitHub](https://github.com/NeyDiniz)
 3. Stephani Soares Junqueira (DEV) [LinkedIn](https://www.linkedin.com/in/stephani-soares), [Github](https://github.com/stessada)
