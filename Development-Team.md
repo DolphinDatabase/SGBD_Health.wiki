@@ -1,5 +1,10 @@
 1. Leandro Massafera Vieira (P.O) [LinkedIn](http://linkedin.com/in/leandro-massafera), [Github](https://github.com/Leandro-massafera) 
-2. Neylkson Diniz Pereira (Scrum Master) [LinkedIn](https://www.linkedin.com/in/neylkson-diniz-a3b9396b), [GitHub](https://github.com/NeyDiniz)
+
+2. Neylkson Diniz Pereira (Scrum Master) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Neylkson-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/neylkson-diniz-a3b9396b/)](https://www.linkedin.com/in/neylkson-diniz-a3b9396b/)
+[![GitHub](https://img.shields.io/badge/-@NeyDiniz-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/NeyDiniz)
+(https://github.com/NeyDiniz)
+
 3. Stephani Soares Junqueira (DEV) [LinkedIn](https://www.linkedin.com/in/stephani-soares), [Github](https://github.com/stessada)
 4. Beatriz Medeiros (DEV) [LinkedIn](https://www.linkedin.com/in/beatriz-medeiros-a98396202/), [Github](https://gist.github.com/beamedeiros)  
 5. Guilherme Akinyele de Almeida (DEV) - [LinkedIn](https://www.linkedin.com/in/guilherme-akinyele/), [GitHub](https://github.com/gui-akinyele)
