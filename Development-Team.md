@@ -7,7 +7,10 @@
 [![GitHub](https://img.shields.io/badge/-@NeyDiniz-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/NeyDiniz)
 
 
-3. Stephani Soares Junqueira (DEV) [LinkedIn](https://www.linkedin.com/in/stephani-soares), [Github](https://github.com/stessada)
+3. Stephani Soares Junqueira (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Stephani-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/neylkson-diniz-a3b9396b/)](https://www.linkedin.com/in/stephani-soares)
+[![GitHub](https://img.shields.io/badge/-@Stephani-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/stephani-ss)
+
 4. Beatriz Medeiros (DEV) [LinkedIn](https://www.linkedin.com/in/beatriz-medeiros-a98396202/), [Github](https://gist.github.com/beamedeiros)  
 5. Guilherme Akinyele de Almeida (DEV) - [LinkedIn](https://www.linkedin.com/in/guilherme-akinyele/), [GitHub](https://github.com/gui-akinyele)
 6. José Maria Reis dos Santos (DEV) - [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/), [GitHub](https://github.com/Jose0588) 
